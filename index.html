@@ -2664,6 +2664,7 @@ function examView(m) {
 let PDFDOC = null, PDFID = null;
 function openDoc(d) { go('unterlagen', d); }
 function vUnterlagen(m, arg) {
+  const gewaehlt = !!arg;
   arg = arg || { pdf: '01', page: 1 };
   m.innerHTML = `<div class="view-title"><h2>Unterlagen</h2><p>Eure Hefteinträge, Arbeitsblätter, alten Kurzarbeiten und Programme.</p></div>
   <div class="split"><div><h3 style="margin-bottom:8px">PDFs</h3><div class="doclist">${PDFS.map(p => `<button data-d="${p.id}" class="${arg.pdf === p.id ? 'on' : ''}"><span class="num">${p.id}</span><span>${esc(p.titel)}<br><span class="small muted">${p.seiten} S.</span></span></button>`).join('')}</div>
@@ -2700,6 +2701,7 @@ function vUnterlagen(m, arg) {
   $('#pp', dv).onclick = () => { page--; draw(); }; $('#np', dv).onclick = () => { page++; draw(); };
   $('#zm', dv).onclick = () => { zoom = Math.max(.5, zoom - .25); draw(); }; $('#zp', dv).onclick = () => { zoom = Math.min(4, zoom + .25); draw(); };
   draw();
+  if (gewaehlt && window.innerWidth < 1000) setTimeout(() => dv.scrollIntoView({ block: 'start' }), 50);
 }
 
 // ================= 9. Extras =================
