@@ -1,0 +1,34 @@
+LERNAPP C# – OBJEKTORIENTIERUNG  ·  Anleitung zum Hochladen
+Adresse danach: https://julian-lernen.github.io/csharp-oop/
+
+A – Repository anlegen (einmal für diese Lernapp)
+1. github.com öffnen, anmelden → Organisation "julian-lernen" öffnen → Button "New"
+   (oder oben rechts "+" → "New repository", Owner: julian-lernen).
+2. Repository name: csharp-oop · "Public" · Haken bei "Add a README file" → "Create repository".
+
+B – Dateien hochladen (am PC)
+1. ZIP entpacken → Ordner "csharp-oop" öffnen.
+2. Im Repository: "Add file" → "Upload files".
+3. ALLES im Ordner csharp-oop markieren (Strg+A): index.html, manifest.json, sw.js,
+   icon-192.png, icon-512.png, .nojekyll und den Ordner "pdfs" – ins Upload-Fenster ziehen.
+   Den Ordner pdfs selbst mitziehen, nicht nur seinen Inhalt!
+4. "Commit changes" klicken, warten bis alles hochgeladen ist.
+
+C – GitHub Pages einschalten
+1. "Settings" → links "Pages".
+2. Source: "Deploy from a branch" → Branch "main", Ordner "/ (root)" → "Save".
+3. 1–2 Minuten warten (Status unter "Actions", grüner Haken = online).
+
+D – Auf dem Lenovo-Tablet
+1. Adresse in Chrome öffnen → Menü ⋮ → "Zum Startbildschirm hinzufügen" / "App installieren".
+2. Einmal mit Internet alle Bereiche öffnen und ein PDF anzeigen → danach offline nutzbar.
+
+Neue Version: vorher in der App Extras → "Fortschritt sichern", dann Dateien wie in B neu
+hochladen (gleiche Namen werden ersetzt), App mit Internet öffnen und neu laden.
+Nach der Kurzarbeit löschen: Settings → ganz unten "Delete this repository".
+
+Fehlerhilfe
+- 404: 2 Min. warten; Name csharp-oop und Pages (Teil C) prüfen.
+- PDFs öffnen nicht: Liegt der Ordner pdfs im Repository?
+- Alte Version erscheint: App schließen, mit Internet neu öffnen und neu laden.
+- Ordner-Upload geht zuverlässig nur am PC (Chrome/Edge/Firefox), nicht am Tablet.
